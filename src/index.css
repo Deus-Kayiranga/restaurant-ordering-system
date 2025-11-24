@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper so the demo bottom cart doesn't overlap content too much */
+body { padding-bottom: 5rem; }
